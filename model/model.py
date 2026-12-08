@@ -100,3 +100,5 @@ class Model:
         # Verifica di coerenza tra le due tecniche
         assert set(raggiungibili_bfs) == set(raggiungibili_iter)
         return raggiungibili_bfs
+
+
